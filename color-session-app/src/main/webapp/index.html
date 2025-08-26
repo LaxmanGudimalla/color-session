@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>Color Session Login</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style>
+        body { font-family: system-ui, sans-serif; max-width: 520px; margin: 4rem auto; }
+        form { display: flex; gap: 0.5rem; }
+        input[type=text] { flex: 1; padding: 0.6rem; }
+        button { padding: 0.6rem 1rem; cursor: pointer; }
+        .tip { color: #555; margin-top: 0.75rem; }
+        nav { margin-top: 1rem; }
+        a { text-decoration: none; }
+    </style>
+</head>
+<body>
+<h1>Login with a Color</h1>
+<p>Type <strong>red</strong> or <strong>blue</strong>. Any other value will not create a session.</p>
+
+<form method="post" action="color">
+    <input name="color" placeholder="red or blue" autocomplete="off" />
+    <button type="submit">Submit</button>
+</form>
+
+<nav class="tip">
+    <p><a href="color">Check Session Status</a> (GET /color)</p>
+</nav>
+</body>
+</html>

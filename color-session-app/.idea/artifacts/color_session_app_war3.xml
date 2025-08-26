@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="war" name="color-session-app:war3">
+    <output-path>$PROJECT_DIR$/out/artifacts/color_session_app_war3</output-path>
+    <root id="archive" name="color-session-app_war.war">
+      <element id="artifact" artifact-name="color-session-app:war exploded" />
+    </root>
+  </artifact>
+</component>
